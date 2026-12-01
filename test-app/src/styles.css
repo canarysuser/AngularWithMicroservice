@@ -1,0 +1,14 @@
+/* You can add global styles to this file, and also import other style files */
+@import "../node_modules/bootstrap/dist/css/bootstrap.min.css";
+
+/* global application level styles */ 
+h1 { 
+    background-color: transparent;
+}
+/* 
+ng s -o 
+ng serve --open 
+ng serve -o 
+ng s --open 
+
+*/

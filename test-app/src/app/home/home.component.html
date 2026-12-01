@@ -1,0 +1,24 @@
+<h4>Home Component</h4>
+
+@if (isCompleted) {
+    <p>The task is {{ taskStatus }}.</p>
+    <button (click)="updateStatus()" 
+            class="btn btn-sm btn-outline-danger">Reset</button>
+} 
+@else { 
+    <p>The task is {{ taskStatus }}.</p>
+    <button (click)="updateStatus()" 
+            class="btn btn-sm btn-success">Complete task.</button>
+}
+<br/>
+<button [disabled]="isCompleted" class="btn btn-lg btn-dark"> 
+    Toggle Button
+</button>
+
+<div class="row">
+<!-- Repeating blocks of elements -->
+@for(item of collection; track item.name) {
+    <div class="col-1 p-1">{{item.id}}. {{item.name}}</div>
+}
+</div>
+

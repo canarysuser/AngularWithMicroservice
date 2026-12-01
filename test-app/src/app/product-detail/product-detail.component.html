@@ -1,0 +1,34 @@
+<div class="alert alert-success">
+    {{ this.selectedItem | json }}
+</div>
+<form>
+    <div class="form-group">
+        <label for="productName">Product Name</label>
+        <input type="text" name="productName" id="productName" 
+            [(ngModel)] = "this.selectedItem.productName"
+            class="form-control"
+            />
+    </div>
+    <input type="hidden" name="productId" id="productId" 
+        [value]="this.selectedItem.productId"/>
+    <div class="form-group">
+        <label for="unitPrice">Unit Price</label>
+        <input type="text" name="unitPrice" id="unitPrice" 
+            [(ngModel)] = "this.selectedItem.unitPrice"
+            class="form-control"
+            />
+    </div>
+    <div class="form-group">
+        <label for="unitsInStock">Units In Stock</label>
+        <input type="text" name="unitsInStock" id="unitsInStock" 
+            [(ngModel)] = "this.selectedItem.unitsInStock"
+            class="form-control"
+            />
+    </div>
+    <!-- repeat the form-group for unitPrice, unitsInStock -->
+     <div class="form-group my-3 text-end">
+        <button class="btn btn-outline-warning mx-1">Submit</button>
+        <button class="btn btn-outline-secondary mx-1">Clear</button>
+     </div>
+</form>
+ <!-- @Component.imports : [.., FormsModule] -->

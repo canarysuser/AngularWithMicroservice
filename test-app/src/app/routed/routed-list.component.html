@@ -1,0 +1,27 @@
+<div class="card shadow w-75 p-1 m-auto mt-5">
+    <div class="card-header d-flex">
+            <h3 class="flex-grow-1">Product List</h3>
+            <a [routerLink]="['/routed/create']" class="btn btn-outline-warning">Add New</a>
+        </div>
+    <div class="card-body">
+        <table class="table table-dark table-hover table-striped">
+    <thead>
+        <tr><th>Product name</th><th>Price</th><th></th></tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let item of productList">
+            <td class="fs-4">{{item.productName }} </td>
+            <td>{{item.unitPrice}}</td>
+            <td>
+                <a [routerLink]="['/routed', item.productId]"  
+                    class="btn btn-sm btn-primary">View</a>
+                <a [routerLink]="['/routed/update', item.productId]"  
+                     class="btn btn-sm btn-success">Edit</a>
+                <a [routerLink]="['/routed/delete', item.productId]"  
+                    class="btn btn-sm btn-danger">Remove</a>
+            </td>
+        </tr>
+    </tbody>
+</table>
+    </div>
+</div>

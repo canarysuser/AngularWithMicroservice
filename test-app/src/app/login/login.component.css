@@ -1,0 +1,19 @@
+input.ng-untouched{ 
+    border-left: 5px solid red; 
+}
+input.ng-touched { 
+    border-left: 5px solid blue; 
+}
+
+input.ng-pristine { 
+    border-bottom: 5px solid yellow; 
+}
+input.ng-dirty { 
+    border-bottom: 5px solid green;
+}
+input.ng-valid { 
+    border-right: 5px solid orange; 
+}
+input.ng-invalid { 
+    border-right: 5px solid purple;
+}

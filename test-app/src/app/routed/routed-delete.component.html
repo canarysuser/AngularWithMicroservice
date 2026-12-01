@@ -1,0 +1,28 @@
+<div class="container">
+    <div class="card shadow m-auto w-75 mt-5">
+        <div class="card-header d-flex">
+            <h3 class="flex-grow-1">Remove Product</h3>
+            <a [routerLink]="['/routed/create']" class="btn btn-outline-warning">Add New</a>
+            <a [routerLink]="['/routed/list']" 
+                class="btn btn-outline-secondary">Back to List</a>
+        </div>
+        <div class="card-body border border-5 border-danger">
+            <app-routed-product  
+                [isReadOnly]="true" 
+                [model]="model" 
+                >
+            </app-routed-product>
+            <div class="form-group my-3">
+                Delete this product?
+                <button class="btn btn-sm btn-danger mx-2" 
+                    (click)="onSubmit(model)">
+                    Yes
+                </button>
+                <a class="btn btn-sm btn-secondary mx-2"
+                    [routerLink]="['/routed/list']">
+                    No
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
